@@ -20,7 +20,7 @@ description = "Derive macro for the conflate::Merge trait"
 proc-macro = true
 
 [dependencies]
-proc-macro-error2 = "2.0"
+proc-macro-error3 = { version = "3.1", default-features = false, features = ["syn2-error"] }
 proc-macro2 = "1.0"
 quote = "1.0"
 syn = "2.0"
